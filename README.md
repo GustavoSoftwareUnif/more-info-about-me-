@@ -1,28 +1,28 @@
-# more-info-about-me-
+# Hi, I'm Gustavo Ardigo! 👋
 
-# Hi, I'm Gustavo Ardigo.
+🎓 Software Engineering student at **UniFil**.
 
-🎓 Software Engineering student at **UniFil** (1st year).
+💻 Currently learning **Java** and **HTML**.
 
-💻 Currently learning **Java** and developing my programming skills.
-
-🚀 Exploring software development through personal and academic projects.
+🚀 Building personal and academic projects while exploring software development.
 
 ### 🛠️ Technologies & Tools
 
-- **Currently learning:** JAVA and HTML...
-- **Areas of interest:** Software Development
-- **Tools:** Git & GitHub
+- **Languages:** Java, HTML
+- **Tools:** Git and GitHub
+- **Currently focused on:** Programming fundamentals and software development.
 
 ### 📚 About Me
 
-- Software Engineering undergraduate student.
-- Building projects to improve my programming skills.
-- Always learning and exploring new technologies.
-- Interested in growing as a software developer.
+- Software Engineering student.
+- Improving my programming and problem-solving skills.
+- Interested in learning new technologies and building useful projects.
 
-### 📫 Connect with me
+### 📂 Projects
 
-📩 gustavoardigo2007@gmail.com
+- Personal projects
+- Academic projects
 
-📱 +55 43 98825-7877
+### 📫 Contact
+
+- **Email:** gustavoardigo2007@gmail.com
