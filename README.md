@@ -24,4 +24,5 @@
 ### 📫 Connect with me
 
 📩 gustavoardigo2007@gmail.com
+
 📱 +55 43 98825-7877
